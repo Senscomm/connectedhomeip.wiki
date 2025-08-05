@@ -22,6 +22,9 @@ sudo ./chip-ota-provider-app \
     --version 2 \
     --KVS ~/page/tmp/kvs
 ```
+please be noted that
+- delete the ~/page/tmp/kvs file if you want to re-commissioning the ota-provider-app
+
 
 ### commissioning the ota-provider-app by chip-tool
 ```
