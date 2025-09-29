@@ -1,3 +1,5 @@
+### create higher version matter bin
+Add `#define CHIP_DEVICE_CONFIG_DEVICE_SOFTWARE_VERSION 2` in `examples/lighting-app/senscomm/scm1612s/include/CHIPProjectConfig.h`
 ### create Matter OTA file
 ```
 python3 src/app/ota_image_tool.py create \
